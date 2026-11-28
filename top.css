@@ -1,0 +1,94 @@
+/* index */
+/* nextStage */
+.nextStage{
+    padding: 1rem 1rem;
+}
+.nextStageInfo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.nextStagePoster{
+    max-width: 30%;
+}
+.nextStagePoster img{
+    max-height: 75vh;
+}
+/* .nextStageText{
+    justify-content: center;
+    align-items: center;
+} */
+.nextStageText .description{
+    text-align: center;
+}
+/* theaterInfo */
+.theaterInfo{
+    padding: 1rem 1rem;
+}
+.theaterInfoDtl{
+    /* align-items: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.theaterInfoDtl img{
+    max-height: 75vh;
+    max-width: 33vw;
+}
+.theaterInfoText .description{
+    text-align: center;
+}
+.theaterInfoSns{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 1.5rem;
+}
+.theaterInfoSns .sns {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 145px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: #E9E3EB;
+    color: #2D2E1B;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease, color .2s ease;
+}
+.theaterInfoSns .sns::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: -3px;
+    border-radius: inherit;
+    opacity: .95;
+    transition: filter .2s ease;
+}
+.theaterInfoSns .sns::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 1px;
+    border-radius: inherit;
+    background: #E9E3EB;
+}
+.theaterInfoSns .snsX::before {
+    background: #1D9BF0;
+}
+.theaterInfoSns .snsI::before {
+    background: linear-gradient(
+        125deg,
+        #FEDA75 0%,
+        #FA7E1E 28%,
+        #D62976 62%,
+        #962FBF 82%,
+        #4F5BD5 100%
+    );
+}
