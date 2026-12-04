@@ -28,6 +28,9 @@ a:hover{
 main{
     padding-top: 80px;
 }
+section{
+    padding: 1rem 1rem;
+}
 .mobile{
     display: none;
 }
