@@ -1,8 +1,7 @@
-/* index */
 /* nextStage */
-.nextStage{
+/* .nextStage{
     padding: 1rem 1rem;
-}
+} */
 .nextStageInfo{
     display: flex;
     justify-content: center;
@@ -91,4 +90,10 @@
         #962FBF 82%,
         #4F5BD5 100%
     );
+}
+@media screen and (max-width: 767px){
+    .nextStageInfo,
+    .theaterInfoDtl{
+        display: block;
+    }
 }
