@@ -91,9 +91,11 @@
         #4F5BD5 100%
     );
 }
-@media screen and (max-width: 767px){
+/* @media screen and (max-width: 767px){
     .nextStageInfo,
     .theaterInfoDtl{
         display: block;
+        justify-content: center;
+        align-items: center;
     }
-}
+} */
